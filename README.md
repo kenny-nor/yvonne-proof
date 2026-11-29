@@ -22,8 +22,9 @@ This repository publishes the exact picks behind each code, so anyone can check 
 | Box | File | Lock code | Posted |
 |---|---|---|---|
 | Yvonne's Genie Max (12-leg slip, $20 to pay $45,212.66) | `2026/week12/genie_max.json` | **BF09F17FFEAEDF75** | Sun Nov 22, about 8:40 PM ET, before the first game (Thu Nov 26, 1:00 PM ET) |
+| Yvonne's Genie Max, Week 12 Sunday (13 legs, $5 to pay $11,475.64) | `2026/week12/sunday_genie_max/genie_max.json` | **8F9F401FCC9D03A6** | Sun Nov 29, about 10:40 AM ET, before the first game (1:00 PM ET) |
 
-The bet itself was placed on DraftKings Sun Nov 22 at 7:53:46 PM ET. The three slip screenshots (`dk_slip_*.png`) and the published picture (`genie_max_post.png`) are in the same folder. The code proves the 12 legs were fixed when this file was added, as timed by GitHub. The screenshots show the placement time. Both are display-only and not in the Lightning Strikes record.
+The first bet was placed on DraftKings Sun Nov 22 at 7:53:46 PM ET. The Sunday slip (ticket DK639315604391253836) was placed Sun Nov 29 at 9:47:19 AM ET; its three screenshots are in `2026/week12/sunday_genie_max/`. The three slip screenshots (`dk_slip_*.png`) and the published picture (`genie_max_post.png`) are in the same folder. The code proves the 12 legs were fixed when this file was added, as timed by GitHub. The screenshots show the placement time. Both are display-only and not in the Lightning Strikes record.
 
 ## Honest notes
 - **This repository was created on Nov 22, 2026 at about 5 PM ET.** The Week 11 files below were added after the 1:00 PM games started, so for Week 11 the *independent* timestamp covers only what was added at that moment. The "first live" times in the table come from the app's own private history and cannot be checked from here.
