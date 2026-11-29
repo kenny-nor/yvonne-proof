@@ -21,6 +21,7 @@ This repository publishes the exact picks behind each code, so anyone can check 
 ## Week 12 (Thanksgiving week, Nov 26 to Nov 29, 2026)
 | Box | File | Lock code | Posted |
 |---|---|---|---|
+| Official picks, Week 12 (Golden HOU ML, Hot JAX ML, engine picks only) | `2026/week12/official.json` | **512C1B3E46B433FF** | Sun Nov 29, 11:40 AM ET, before the first game (1:00 PM ET). Released by hand; the scheduled 11:30 release had not posted yet |
 | Yvonne's Genie Max (12-leg slip, $20 to pay $45,212.66) | `2026/week12/genie_max.json` | **BF09F17FFEAEDF75** | Sun Nov 22, about 8:40 PM ET, before the first game (Thu Nov 26, 1:00 PM ET) |
 | Yvonne's Genie Max, Week 12 Sunday (13 legs, $5 to pay $11,475.64) | `2026/week12/sunday_genie_max/genie_max.json` | **8F9F401FCC9D03A6** | Sun Nov 29, about 10:40 AM ET, before the first game (1:00 PM ET) |
 
