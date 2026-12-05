@@ -27,6 +27,12 @@ This repository publishes the exact picks behind each code, so anyone can check 
 
 The first bet was placed on DraftKings Sun Nov 22 at 7:53:46 PM ET. The Sunday slip (ticket DK639315604391253836) was placed Sun Nov 29 at 9:47:19 AM ET; its three screenshots are in `2026/week12/sunday_genie_max/`. The three slip screenshots (`dk_slip_*.png`) and the published picture (`genie_max_post.png`) are in the same folder. The code proves the 12 legs were fixed when this file was added, as timed by GitHub. The screenshots show the placement time. Both are display-only and not in the Lightning Strikes record.
 
+## Week 13 (Dec 5 to Dec 7, 2026)
+
+| What | File | Lock code | Posted |
+|---|---|---|---|
+| Yvonne's Genie 18 (9 games, a win pick and a total in each; no prices) | `2026/week13/genie18/genie18.json` | **76FF54259BD63327** | Sat Dec 5, 1:10 PM ET, before the first game (Texas–Georgia, 4:00 PM ET) |
+
 ## Honest notes
 - **This repository was created on Nov 22, 2026 at about 5 PM ET.** The Week 11 files below were added after the 1:00 PM games started, so for Week 11 the *independent* timestamp covers only what was added at that moment. The "first live" times in the table come from the app's own private history and cannot be checked from here.
 - **Official picks changed before kickoff.** The 11:03 AM version had Max Return legs KC -10 and NO@CHI Under 58.5. They became KC -6.5 and Under 60.5 (to match lines sportsbooks offer). The Cross Sports box also lost a "Tier A" label on Celtics ML after the noon recheck. The code here is the version published at about 5 PM.
