@@ -32,6 +32,8 @@ The first bet was placed on DraftKings Sun Nov 22 at 7:53:46 PM ET. The Sunday s
 | What | File | Lock code | Posted |
 |---|---|---|---|
 | Yvonne's Genie 18 (9 games, a win pick and a total in each; no prices) | `2026/week13/genie18/genie18.json` | **76FF54259BD63327** | Sat Dec 5, 1:10 PM ET, before the first game (Texas–Georgia, 4:00 PM ET) |
+| Double-Up, Week 1 ($100: Eagles ML + Commanders ML) | `2026/week13/tickets/2026_week13_1_doubleup.json` | **0E0344BEDE99FFCB** | Sat Dec 5, 7:12 PM ET, before the first game (Sun 1:00 PM ET) |
+| 10K Challenge, Life #2, Step 1 ($50: Bears ML + Bills ML) | `2026/week13/tickets/2026_week13_2_10k_life2_step1.json` | **979BB79373A1B113** | Sat Dec 5, 7:12 PM ET, before the first game (Sun 1:00 PM ET) |
 
 ## Honest notes
 - **This repository was created on Nov 22, 2026 at about 5 PM ET.** The Week 11 files below were added after the 1:00 PM games started, so for Week 11 the *independent* timestamp covers only what was added at that moment. The "first live" times in the table come from the app's own private history and cannot be checked from here.

@@ -1,0 +1,30 @@
+{
+ "postedAt": "2026-12-06T00:12:12.000Z",
+ "title": "💰 10K Challenge, Life #2, Step 1 · $50",
+ "lockLabel": "10K Challenge, Life #2, Step 1 (locked Sat Dec 5, before kickoffs)",
+ "note": "Bears ML + Bills ML. Price about -118, so $50 pays about $92. Weakest leg: the Bears. Jacksonville is still 8-3 even beat up. Check your app for current odds. Research picks, not guarantees. 21+.",
+ "groups": [
+  {
+   "name": "Jaguars at Bears · 1:00 PM",
+   "why": "9-2 and on a win streak. Jacksonville is missing its top WR, RB, TE and a lineman.",
+   "legs": [
+    {
+     "pick": "Bears ML",
+     "market": "Moneyline",
+     "price": "-183"
+    }
+   ]
+  },
+  {
+   "name": "Bills at Patriots · 4:25 PM",
+   "why": "10-1 and just held Mahomes to 10. New England is on its backup QB.",
+   "legs": [
+    {
+     "pick": "Bills ML",
+     "market": "Moneyline",
+     "price": "-514"
+    }
+   ]
+  }
+ ]
+}

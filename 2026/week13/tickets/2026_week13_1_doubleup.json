@@ -1,0 +1,30 @@
+{
+ "postedAt": "2026-12-06T00:12:12.000Z",
+ "title": "🔁 Double-Up, Week 1 · $100",
+ "lockLabel": "Double-Up, Week 1 (locked Sat Dec 5, before kickoffs)",
+ "note": "Eagles ML + Commanders ML. Price about +100, so $100 pays about $200. Weakest leg: the Eagles, a backup QB on the road. Philly's defense is the edge. Check your app for current odds. Research picks, not guarantees. 21+.",
+ "groups": [
+  {
+   "name": "Eagles at Cardinals · 4:05 PM",
+   "why": "Won 2 straight. Arizona starts rookie Kedon Slovis (his first NFL start) with Beck out.",
+   "legs": [
+    {
+     "pick": "Eagles ML",
+     "market": "Moneyline",
+     "price": "-218"
+    }
+   ]
+  },
+  {
+   "name": "Commanders at Titans · 1:00 PM",
+   "why": "Won 3 straight. Tennessee is missing LT Dan Moore and G Jackson Slater.",
+   "legs": [
+    {
+     "pick": "Commanders ML",
+     "market": "Moneyline",
+     "price": "-272"
+    }
+   ]
+  }
+ ]
+}
